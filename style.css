@@ -1,0 +1,152 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#0f172a,#020617,#1e293b);
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#020617;
+position:fixed;
+width:100%;
+z-index:1000;
+box-shadow:0 0 15px rgba(0,255,255,0.3);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+position:relative;
+}
+
+/* underline animation */
+
+nav a::after{
+content:"";
+width:0%;
+height:2px;
+background:#00f2ff;
+position:absolute;
+left:0;
+bottom:-5px;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+nav a:hover{
+color:#00f2ff;
+}
+
+/* SECTION */
+
+section{
+min-height:100vh;
+padding:100px 20px;
+text-align:center;
+}
+
+/* HOME */
+
+.home{
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* PROFILE IMAGE */
+
+.profile{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid #00f2ff;
+object-fit:cover;
+box-shadow:0 0 20px #00f2ff;
+animation:float 3s infinite ease-in-out;
+}
+
+/* floating animation */
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+/* SKILLS */
+
+.skills-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.skill{
+background:linear-gradient(45deg,#f97316,#fb923c);
+margin:10px;
+padding:15px 25px;
+border-radius:12px;
+transition:0.3s;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* hover effect */
+
+.skill:hover{
+transform:scale(1.15) rotate(2deg);
+background:linear-gradient(45deg,#22c55e,#4ade80);
+color:black;
+}
+
+/* PROJECT */
+
+.project-card{
+background:#1e293b;
+padding:20px;
+margin:20px auto;
+width:300px;
+border-radius:10px;
+transition:0.4s;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* hover animation */
+
+.project-card:hover{
+transform:translateY(-12px) scale(1.05);
+background:linear-gradient(45deg,#38bdf8,#22c55e);
+color:black;
+}
+
+/* CONTACT LINKS */
+
+a{
+color:#38bdf8;
+}
+
+a:hover{
+color:#22c55e;
+}
